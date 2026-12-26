@@ -34,7 +34,7 @@ cmake --build build --target libzmq-static --parallel ${CPU_COUNT}
 cmake --build build --target antlr4_static --parallel ${CPU_COUNT}
 cmake --build build --target omcgc --parallel ${CPU_COUNT}
 cmake --build build --target OpenModelicaRuntimeCGC --parallel ${CPU_COUNT}
-cmake --build build --target rust_omcruntime ${CPU_COUNT}
+cmake --build build --target rust_omcruntime --parallel ${CPU_COUNT}
 cmake --build build --target omcruntime --parallel ${CPU_COUNT}
 cmake --build build --target bomc --parallel ${CPU_COUNT}
 cmake --build build --target omcfrontendcppabsyn --parallel ${CPU_COUNT}

@@ -22,7 +22,7 @@ outputs:
       name: openmodelica-build
     requirements:
       build:
-        - cmake
+        - cmake <4.5
         - ninja
         - rust
         - ${{ stdlib('c') }}

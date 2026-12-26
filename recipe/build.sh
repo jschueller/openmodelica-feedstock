@@ -24,12 +24,21 @@ cmake --build build --target fmilib --parallel ${CPU_COUNT}
 cmake --build build --target ColPack_static --parallel ${CPU_COUNT}
 cmake --build build --target primme --parallel ${CPU_COUNT}
 cmake --build build --target simdjson --parallel ${CPU_COUNT}
+cmake --build build --target lis --parallel ${CPU_COUNT}
 cmake --build build --target cminpack --parallel ${CPU_COUNT}
+cmake --build build --target metis --parallel ${CPU_COUNT}
 cmake --build build --target ipopt --parallel ${CPU_COUNT}
 cmake --build build --target moo --parallel ${CPU_COUNT}
+cmake --build build --target ryu --parallel ${CPU_COUNT}
 cmake --build build --target libzmq-static --parallel ${CPU_COUNT}
 cmake --build build --target antlr4_static --parallel ${CPU_COUNT}
+cmake --build build --target omcgc --parallel ${CPU_COUNT}
+cmake --build build --target OpenModelicaRuntimeCGC --parallel ${CPU_COUNT}
+cmake --build build --target rust_omcruntime ${CPU_COUNT}
 cmake --build build --target omcruntime --parallel ${CPU_COUNT}
+cmake --build build --target bomc --parallel ${CPU_COUNT}
+cmake --build build --target omcfrontendcppabsyn --parallel ${CPU_COUNT}
+
 cmake --build build --target install --parallel ${CPU_COUNT}
 
 # Bundled 3rdParty leftovers that collide with real packages (mirrors AUR
